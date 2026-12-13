@@ -6,7 +6,8 @@
   "homepage": "https://Mostafashadow1.github.io/react-loadly/",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && pnpm prerender",
+    "prerender": "vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "type-check": "tsc -b",
     "lint": "eslint .",
     "preview": "vite preview",
