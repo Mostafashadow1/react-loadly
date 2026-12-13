@@ -37,10 +37,12 @@ export const MorphLoader: React.FC<IMorphLoaderProps> = (props) => {
 
   const animationSettings = getOptimizedAnimationSettings(speed);
   const sizeValue = getSizeValue(size);
+  // The SVG path is drawn in plain numbers, so the viewBox needs the number
+  // without its unit ("45", not "45px").
+  const numSize = typeof size === "number" ? size : parseInt(sizeValue);
 
   // Generate SVG path based on variant
   const generatePath = useMemo(() => {
-    const numSize = typeof size === "number" ? size : parseInt(getSizeValue(size));
     const center = numSize / 2;
     const radius = numSize / 2 - 4;
 
@@ -71,7 +73,7 @@ export const MorphLoader: React.FC<IMorphLoaderProps> = (props) => {
                 C ${center - radius},${center - radius * 0.5} ${center - radius * 0.5},${center - radius} ${center},${center - radius}
                 Z`;
     }
-  }, [variant, size]);
+  }, [variant, numSize]);
 
   const containerStyle = useFullscreen({
     fullscreen,
@@ -108,7 +110,7 @@ export const MorphLoader: React.FC<IMorphLoaderProps> = (props) => {
       data-testid={dataTestId}
       {...restProps}
     >
-      <svg style={svgStyle} viewBox={`0 0 ${sizeValue} ${sizeValue}`} data-testid={testId ? `${testId}-svg` : undefined}>
+      <svg style={svgStyle} viewBox={`0 0 ${numSize} ${numSize}`} data-testid={testId ? `${testId}-svg` : undefined}>
         <path d={generatePath} fill={color} style={shapeStyle} data-testid={testId ? `${testId}-shape` : undefined} />
       </svg>
 
