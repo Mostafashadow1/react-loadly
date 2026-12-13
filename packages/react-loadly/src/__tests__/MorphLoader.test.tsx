@@ -37,6 +37,14 @@ describe("MorphLoader", () => {
     expect(svg).toHaveStyle("width: 50px");
   });
 
+  it("uses a unitless viewBox for numeric and px sizes", () => {
+    const { rerender } = render(<MorphLoader size={45} />);
+    expect(screen.getByTestId("morph-loader-svg")).toHaveAttribute("viewBox", "0 0 45 45");
+
+    rerender(<MorphLoader size="60px" />);
+    expect(screen.getByTestId("morph-loader-svg")).toHaveAttribute("viewBox", "0 0 60 60");
+  });
+
   it("renders different variants", () => {
     const { rerender } = render(<MorphLoader variant="blob" />);
     expect(screen.getByTestId("morph-loader-svg")).toBeInTheDocument();
