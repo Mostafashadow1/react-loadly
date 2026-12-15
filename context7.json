@@ -12,7 +12,7 @@
     "**/__tests__"
   ],
   "rules": [
-    "To skeleton an existing component, wrap it: `<Skeletonize loading={isLoading}><UserCard user={data ?? placeholderUser} /></Skeletonize>`. Pass realistic placeholder data while loading; the real component renders and its text, images, icons and controls become skeleton blocks. Do not write a separate skeleton layout for a component you can wrap.",
+    "To skeleton a component, wrap it: `<Skeletonize loading={isLoading}><UserCard user={data ?? placeholderUser} /></Skeletonize>`. While loading, its text, images and controls become skeleton blocks. Don't build a separate skeleton.",
     "For skeletons of UI that does not exist yet (e.g. a page shell), use explicit `SkeletonLoader` + `SkeletonGroupLoader`. `AutoSkeletonLoader` is deprecated and will be removed in v4; do not use it.",
     "`Skeletonize` props: `loading`, `animation`, `baseColor`, `highlightColor`, `speed`, `loadingLabel`, `as`. Add `data-skeleton` to an element that should also become a block.",
     "Import the stylesheet once in the app root: `import \"react-loadly/styles.css\"` (or wrap the app with `<LoadlyProvider>`, which injects styles).",
