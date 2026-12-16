@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://Mostafashadow1.github.io/react-loadly/",
+  "homepage": "https://react-loadly.shadow-coding.com/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build && pnpm prerender",

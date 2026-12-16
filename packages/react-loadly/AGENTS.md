@@ -98,4 +98,4 @@ import { SpinLoader } from "react-loadly/loaders";
 - Provider: `LoadlyProvider` (`theme` "light" | "dark", `color`, `secondaryColor`, `speed`, `injectStyles`, `loaderCenter`).
 - Hooks: `useLoaderState`, `useMultipleLoaderStates`, `useAsyncLoader(asyncFn, deps, options)`, `useFullscreen`, `useSkeletonState`, `useSkeleton`, `useSkeletonTheme`.
 
-Full docs: https://mostafashadow1.github.io/react-loadly/
+Full docs: https://react-loadly.shadow-coding.com/

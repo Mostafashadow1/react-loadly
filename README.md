@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/react-loadly" target="_blank">📦 NPM</a>
   •
-  <a href="https://mostafashadow1.github.io/react-loadly/" target="_blank">🌐 Showcase</a>
+  <a href="https://react-loadly.shadow-coding.com/" target="_blank">🌐 Showcase</a>
   •
   <a href="https://github.com/Mostafashadow1/react-loadly/blob/main/packages/react-loadly/README.md" target="_blank">📖 Documentation</a>
   •
@@ -46,7 +46,7 @@
 >
 > Visit the official showcase:
 >
-> **https://mostafashadow1.github.io/react-loadly/**
+> **https://react-loadly.shadow-coding.com/**
 
 ---
 
@@ -114,7 +114,7 @@ export function Profile() {
 - **Theming**: `baseColor`, `highlightColor` and `speed` props, or inherit them from `SkeletonGroupLoader`.
 - **SSR and Next.js App Router ready**, and children keep their state when `loading` toggles.
 
-[Live examples](https://mostafashadow1.github.io/react-loadly/#skeletonize) · [Full docs](https://github.com/Mostafashadow1/react-loadly/blob/main/packages/react-loadly/README.md#skeletonize)
+[Live examples](https://react-loadly.shadow-coding.com/#skeletonize) · [Full docs](https://github.com/Mostafashadow1/react-loadly/blob/main/packages/react-loadly/README.md#skeletonize)
 
 Also in 3.1: the package is smaller, with 28 files instead of 972 (about 1 MB unpacked instead of 1.5 MB).
 
@@ -185,7 +185,7 @@ https://www.npmjs.com/package/react-loadly
 
 ### 🌐 Showcase & Documentation
 
-https://mostafashadow1.github.io/react-loadly/
+https://react-loadly.shadow-coding.com/
 
 ### 📖 Package Source
 
@@ -264,7 +264,7 @@ pnpm test
 
 For full documentation, component APIs, examples, skeleton patterns, hooks, and production guides, visit:
 
-### 🌐 https://mostafashadow1.github.io/react-loadly/
+### 🌐 https://react-loadly.shadow-coding.com/
 
 Or browse the package documentation directly:
 

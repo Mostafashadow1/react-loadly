@@ -99,7 +99,7 @@ import { SpinLoader } from "react-loadly/loaders";
 - Hooks: `useLoaderState`, `useMultipleLoaderStates`, `useAsyncLoader(asyncFn, deps, options)`, `useFullscreen`, `useSkeletonState`, `useSkeleton`, `useSkeletonTheme`.
 
 ## Links
-- [Website](https://mostafashadow1.github.io/react-loadly/)
+- [Website](https://react-loadly.shadow-coding.com/)
 - [README](https://github.com/Mostafashadow1/react-loadly#readme)
 - [npm](https://www.npmjs.com/package/react-loadly)
 - [Issues](https://github.com/Mostafashadow1/react-loadly/issues)

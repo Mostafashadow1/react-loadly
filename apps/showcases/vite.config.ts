@@ -14,7 +14,7 @@ export default defineConfig({
       "react-dom": path.resolve(__dirname, "./node_modules/react-dom"),
     },
   },
-  base: "/react-loadly/",
+  base: "/",
   // Only used by the prerender step (vite build --ssr). Bundling every
   // dependency keeps a single copy of React in the server render.
   ssr: {

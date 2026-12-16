@@ -14,7 +14,7 @@ Perfect for building **React applications, dashboards, forms, SaaS tools, and da
 
 🔍 **Search-friendly features**: React loading spinner | React loader components | React skeleton loader | React loading indicator | Next.js loader | TypeScript loader | Accessible React loader | React loading animation
 
-🏠 **Home Page**: [https://mostafashadow1.github.io/react-loadly/](https://mostafashadow1.github.io/react-loadly/)
+🏠 **Home Page**: [https://react-loadly.shadow-coding.com/](https://react-loadly.shadow-coding.com/)
 
 [![NPM Version](https://img.shields.io/npm/v/react-loadly.svg)](https://www.npmjs.com/package/react-loadly)
 
@@ -157,7 +157,7 @@ export function Profile() {
 | `loadingLabel` | `string` | `"Loading"` | Text announced to screen readers. |
 | `as` | `React.ElementType` | `"div"` | Wrapper element. |
 
-[Live examples](https://mostafashadow1.github.io/react-loadly/#skeletonize)
+[Live examples](https://react-loadly.shadow-coding.com/#skeletonize)
 
 ---
 
